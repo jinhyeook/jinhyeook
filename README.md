@@ -12,8 +12,6 @@ Python, SQL, Git, Notion <br>
 Pytorch, Tensorflow, Ultralytics, OpenCV, RAG, Flask 
 <br>
 
-https://www.pia.space/
-
 ---
 ### Experience
 > **[PIASPACE](https://www.pia.space/)** - AI Engineer Intern <br>
