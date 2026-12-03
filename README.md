@@ -14,7 +14,7 @@ Pytorch, Tensorflow, Ultralytics, OpenCV, RAG, Flask
 
 ---
 ### Experience
-> **PIASPACE** - AI Intern <br>
+> **PIASPACE** - AI Engineer Intern <br>
 | **🗓️ 2026.10 ~ present** <br>
 
 > **OUTTA AI 부트캠프** <br>
