@@ -13,9 +13,17 @@ Pytorch, Tensorflow, Ultralytics, OpenCV, RAG, Flask
 <br>
 
 ---
-### Work
+### Experience
 > **PIASPACE** - AI Intern <br>
 | **🗓️ 2026.10 ~ present** <br>
+
+> **OUTTA AI 부트캠프** <br>
+| **🗓️ 2025.07 ~ 2025.08** <br>
+PyTorch 기반 딥러닝 아키텍처 및 LLaMA-Factory를 활용한 LLM 파인튜닝(SFT, DPO, PPO) 기법 학습 <br>
+
+> **이스트소프트 AI 개발자 교육** <br>
+| **🗓️ 2024.08 ~ 2024.12** <br>
+AI 모델 개발자 교육 과정 수료 및 팀 프로젝트 경험
 
 ---
 ### Personal Projects
@@ -38,13 +46,3 @@ Pre-trained CNN 기반 사용자 얼굴 표정(분노, 슬픔, 행복, 당황) �
 인스타그램 게시물 데이터 크롤링 수집 및 단어 간 유사도 기반 여행지 추천시스템 구현 <br>
 > keyword : BeautifulSoup, Selenium, MySQL, Flask, PyQt
 <br>
-
----
-### Experience
-> **OUTTA AI 부트캠프** <br>
-| **🗓️ 2025.07 ~ 2025.08** <br>
-PyTorch 기반 딥러닝 아키텍처 및 LLaMA-Factory를 활용한 LLM 파인튜닝(SFT, DPO, PPO) 기법 학습 <br>
-
-> **이스트소프트 AI 개발자 교육** <br>
-| **🗓️ 2024.08 ~ 2024.12** <br>
-AI 모델 개발자 교육 과정 수료 및 팀 프로젝트 경험
