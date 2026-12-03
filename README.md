@@ -38,7 +38,6 @@ Pre-trained CNN 기반 사용자 얼굴 표정(분노, 슬픔, 행복, 당황) �
 인스타그램 게시물 데이터 크롤링 수집 및 단어 간 유사도 기반 여행지 추천시스템 구현 <br>
 > keyword : BeautifulSoup, Selenium, MySQL, Flask, PyQt
 <br>
-<br>
 
 ---
 ### Experience
