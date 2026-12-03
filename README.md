@@ -14,7 +14,7 @@ Pytorch, Tensorflow, Ultralytics, OpenCV, RAG, Flask
 
 ---
 ### Work
-**PIASPACE** - AI Intern <br>
+> **PIASPACE** - AI Intern <br>
 | **🗓️ 2026.10 ~ present** <br>
 
 ---
