@@ -1,6 +1,6 @@
 ### Kim Jin Hyeok <br>
 **AI Engineering & Software Eeningeering Student** <br>
-➡️ **Interest** : Computer Vision, RAG, ML/DL, AI <br>
+➡️ **Interest** : Computer Vision, RAG, AI <br>
 
 > 🎓 Anyang University, Department of Software (2020.03 ~ 2027.02) <br>
 > ✉️ : kimjinhyeok0519@gmail.com <br>
