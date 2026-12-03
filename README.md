@@ -14,9 +14,11 @@ Pytorch, Tensorflow, Ultralytics, OpenCV, RAG, Flask
 <br>
 
 ---
-### Currently Working on
+### Work
 | **PIASPACE** Intern <br>
 | **🗓️ 2026.10 ~ present** <br>
+<br>
+<br>
 
 ---
 ### Personal Projects
