@@ -12,6 +12,7 @@ Python, SQL, Git, Notion <br>
 Pytorch, Tensorflow, Ultralytics, OpenCV, RAG, Flask 
 <br>
 <br>
+
 ---
 ### Currently Working on
 | **PIASPACE** Intern <br>
